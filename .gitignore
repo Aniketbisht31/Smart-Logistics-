@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.venv
+env/
+venv/
+ENV/
+mlruns/
+data/raw/*.csv
+data/processed/*.csv
+model/artifacts/*.keras
+model/artifacts/*.joblib
+.ipynb_checkpoints/
+.DS_Store
